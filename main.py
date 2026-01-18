@@ -1,1 +1,1 @@
-"def hello():\n    print('Hello Git')" 
+"def hello(name):" 
